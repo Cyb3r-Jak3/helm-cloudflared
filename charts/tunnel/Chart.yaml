@@ -8,7 +8,7 @@ type: application
 
 version: 0.3.24
 
-appVersion: "2026.11.2"
+appVersion: "2026.12.0"
 
 icon: https://public-files.cyberjake.xyz/cloudflare-zero-trust.svg
 
