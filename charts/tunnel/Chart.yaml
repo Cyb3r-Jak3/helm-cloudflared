@@ -6,7 +6,7 @@ description: Cyb3r-Jak3's Cloudflared Helm chart
 
 type: application
 
-version: 0.3.25
+version: 0.3.26
 
 appVersion: "2026.12.2"
 
