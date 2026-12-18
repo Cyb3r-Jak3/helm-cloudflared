@@ -2,6 +2,29 @@ apiVersion: v1
 entries:
   cloudflared:
   - apiVersion: v2
+    appVersion: 2026.12.2
+    created: "2026-12-18T01:01:12.177828709Z"
+    description: Cyb3r-Jak3's Cloudflared Helm chart
+    digest: c59fe453152374434c0eadb367944be9abd5cca74cdd62efb3e9e10e888cd544
+    icon: https://public-files.cyberjake.xyz/cloudflare-zero-trust.svg
+    keywords:
+    - cloudflared
+    - cloudflare
+    - argo
+    - tunnel
+    maintainers:
+    - email: connect@cyberjake.xyz
+      name: Cyb3r-Jak3
+      url: https://cyberjake.xyz
+    name: cloudflared
+    sources:
+    - https://github.com/cloudflare/cloudflared
+    - https://github.com/Cyb3r-Jak3/helm-cloudflared
+    type: application
+    urls:
+    - https://github.com/Cyb3r-Jak3/helm-cloudflared/releases/download/cloudflared-0.3.26/cloudflared-0.3.26.tgz
+    version: 0.3.26
+  - apiVersion: v2
     appVersion: 2026.12.0
     created: "2026-12-03T23:29:53.474305911Z"
     description: Cyb3r-Jak3's Cloudflared Helm chart
@@ -733,4 +756,4 @@ entries:
     urls:
     - https://github.com/Cyb3r-Jak3/helm-cloudflared/releases/download/cloudflared-0.1.1/cloudflared-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-03T23:29:53.474602663Z"
+generated: "2026-12-18T01:01:12.178023622Z"
